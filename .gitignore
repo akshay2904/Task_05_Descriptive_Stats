@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+.env.*
+.DS_Store
+
+# Data & secrets
+data/
+outputs/
+*.csv
+*.parquet
+*.xlsx
+*.pdf
+*.xml
+*.json
+
+# Project artifacts
+*.log
+*.tmp
+*.cache
